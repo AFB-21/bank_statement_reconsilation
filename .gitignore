@@ -31,3 +31,11 @@ $RECYCLE.BIN/
 *.log
 التقرير_النهائي_للوحدات_الحسابية.xlsx
 
+
+# App upload & export directories
+uploads/
+exports/
+reconciliation.db
+
+# Node dependencies
+frontend/node_modules/
